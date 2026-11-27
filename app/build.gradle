@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.example.boilerassistant'
+    compileSdk 35
+    defaultConfig { applicationId 'com.example.boilerassistant'; minSdk 23; targetSdk 28; versionCode 14; versionName '0.14' }
+}

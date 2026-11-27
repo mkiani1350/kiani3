@@ -1,0 +1,769 @@
+{
+  "schema_version": "1.1",
+  "created_on": "2026-11-27",
+  "notice": "این بسته داده اولیه است، نه بانک رسمی تأییدشده. رکوردهای دارای user_provided_unverified از اطلاعات قبلی کاربر گرفته شده و باید با دفترچه رسمی همان مدل تطبیق داده شوند. هیچ دستور تعمیر داخلی/گاز/احتراق/برق ارائه نمی‌شود. داده‌های جدید بوتان از منابع ثانویه غیررسمی هستند و تأیید رسمی محسوب نمی‌شوند. راهنماهای افزوده‌شده صرفاً مستندسازی و ایمنی‌اند، نه دستور تعمیر داخلی.",
+  "brands": [
+    {
+      "id": "iran_radiator",
+      "name": "ایران رادیاتور"
+    },
+    {
+      "id": "butan",
+      "name": "بوتان"
+    }
+  ],
+  "models": [
+    {
+      "id": "ir_m24ff",
+      "brand_id": "iran_radiator",
+      "name": "M24FF",
+      "family": "آنالوگ/سری M",
+      "applicability": "نیازمند تطبیق با پلاک و دفترچه مدل"
+    },
+    {
+      "id": "ir_l",
+      "brand_id": "iran_radiator",
+      "name": "سری L",
+      "family": "نامشخص",
+      "applicability": "نیازمند تعیین مدل دقیق"
+    },
+    {
+      "id": "ir_e",
+      "brand_id": "iran_radiator",
+      "name": "سری E",
+      "family": "نامشخص",
+      "applicability": "نیازمند تعیین مدل دقیق"
+    },
+    {
+      "id": "ir_k",
+      "brand_id": "iran_radiator",
+      "name": "سری K",
+      "family": "نامشخص",
+      "applicability": "نیازمند تعیین مدل دقیق"
+    },
+    {
+      "id": "ir_b",
+      "brand_id": "iran_radiator",
+      "name": "سری B",
+      "family": "نامشخص",
+      "applicability": "نیازمند تعیین مدل دقیق"
+    },
+    {
+      "id": "ir_l24cf",
+      "brand_id": "iran_radiator",
+      "name": "L24CF",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "ir_l24ff",
+      "brand_id": "iran_radiator",
+      "name": "L24FF",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "ir_k24ff",
+      "brand_id": "iran_radiator",
+      "name": "K24FF",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "ir_e24ff",
+      "brand_id": "iran_radiator",
+      "name": "E24FF",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "ir_eco22f",
+      "brand_id": "iran_radiator",
+      "name": "Eco22F",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "ir_eco24",
+      "brand_id": "iran_radiator",
+      "name": "Eco24",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "ir_eco28",
+      "brand_id": "iran_radiator",
+      "name": "Eco28",
+      "family": "مدل مشخص‌شده توسط کاربر",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "bu_verona",
+      "brand_id": "butan",
+      "name": "Verona",
+      "family": "بوتان",
+      "applicability": "نیازمند دفترچه رسمی مدل/نسخه"
+    },
+    {
+      "id": "bu_perla",
+      "brand_id": "butan",
+      "name": "Perla / Perla Pro",
+      "family": "بوتان",
+      "applicability": "نیازمند تعیین نسخه"
+    },
+    {
+      "id": "bu_cv",
+      "brand_id": "butan",
+      "name": "CV / CV424S",
+      "family": "بوتان",
+      "applicability": "نیازمند تعیین نسخه"
+    },
+    {
+      "id": "bu_roma",
+      "brand_id": "butan",
+      "name": "Roma",
+      "family": "بوتان",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "bu_benessere",
+      "brand_id": "butan",
+      "name": "Benessere Pro",
+      "family": "بوتان",
+      "applicability": "نیازمند دفترچه رسمی"
+    },
+    {
+      "id": "bu_calda",
+      "brand_id": "butan",
+      "name": "Calda Venezia / Optima",
+      "family": "بوتان",
+      "applicability": "نیازمند تعیین نسخه"
+    }
+  ],
+  "fault_codes": [
+    {
+      "id": "iran_radiator_30_40",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "30+40",
+      "description": "ایراد برد کنترل (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_70",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "70",
+      "description": "افزایش بیش از حد دمای مبدل اصلی یا رسوب‌گرفتگی (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_80",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "80",
+      "description": "فعال شدن ترموستات حد (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_40_70",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "40+70",
+      "description": "کمبود آب مدار گرمایش یا وضعیت مرتبط با پرشر سوئیچ (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_40_80",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "40+80",
+      "description": "وضعیت مرتبط با ترموستات دود (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_40_60_70",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "40+60+70",
+      "description": "فن خاموش و پرشر سوئیچ دود در وضعیت وصل (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_40_60_80",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "40+60+80",
+      "description": "فن روشن و پرشر سوئیچ دود در وضعیت قطع (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_50_60",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده آنالوگ؛ مدل دقیق نامشخص",
+      "code": "50+60",
+      "description": "اتصال کوتاه حسگر NTC گرمایش (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e1",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E1",
+      "description": "مدار/کلید فشار آب در وضعیت باز (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e2",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E2",
+      "description": "تشخیص شعله در حین کار؛ شرح دقیق وابسته به مدل است (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e8",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E8",
+      "description": "فعال شدن ترموستات حد (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e10",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E10",
+      "description": "وضعیت مرتبط با ترموستات دود (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e12_e30_e99",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E12/E30/E99",
+      "description": "خطای برد کنترل (طبق داده ارائه‌شده کاربر؛ تفکیک کدها نیازمند دفترچه است)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e31",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E31",
+      "description": "اتصال کوتاه NTC گرمایش (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e32",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E32",
+      "description": "مدار باز NTC گرمایش (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e41",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E41",
+      "description": "اتصال کوتاه NTC آب گرم مصرفی (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e42",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E42",
+      "description": "مدار باز NTC آب گرم مصرفی (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e50",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E50",
+      "description": "فن خاموش و پرشر سوئیچ هوا در وضعیت وصل (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e51",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E51",
+      "description": "فن روشن و پرشر سوئیچ هوا در وضعیت قطع (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e81",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E81",
+      "description": "مدار ترموستات حد باز (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e88",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E88",
+      "description": "افزایش بیش از حد دمای آب گرمایش (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_e91",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "E91",
+      "description": "نوسان ولتاژ (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "iran_radiator_af",
+      "brand_id": "iran_radiator",
+      "model_ids": [],
+      "model_scope": "خانواده دیجیتال؛ مدل دقیق نامشخص",
+      "code": "AF",
+      "description": "حالت ضدیخ (طبق داده ارائه‌شده کاربر)",
+      "possible_cause": null,
+      "safe_note": "این رکورد راهنمای تشخیص قطعی یا دستور تعمیر نیست. بررسی داخلی دستگاه، برق، گاز، احتراق و دودکش باید فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "user_provided_unverified",
+      "source_note": "شرح/کد از اطلاعاتی است که کاربر قبلاً ارائه کرده؛ هنوز با دفترچه رسمی همان مدل تطبیق داده نشده است."
+    },
+    {
+      "id": "butan_e01_e1",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E01/E1",
+      "description": "عدم تشکیل شعله یا ناموفق بودن روشن‌شدن مشعل؛ معنی دقیق به مدل و نسخه کنترل وابسته است.",
+      "possible_cause": "در منابع ثانویه برای خانواده‌هایی مانند Perla Pro و Verona گزارش شده؛ علت قطعی از روی کد به‌تنهایی تعیین نمی‌شود.",
+      "safe_note": "این شرح، دستور تعمیر نیست. بازکردن محفظه، بررسی گاز، احتراق، دودکش، فن، قطعات برقی و برد فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "secondary_unverified",
+      "source_note": "منبع ثانویه: https://tbdtco.com/butane-package-error-codes/ ؛ برای استفاده قطعی باید با دفترچه رسمی همان مدل تطبیق شود."
+    },
+    {
+      "id": "butan_e02_e2",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E02/E2",
+      "description": "فعال شدن حفاظت دمایی / کلید حرارتی در برخی مدل‌ها؛ تطبیق مدل الزامی است.",
+      "possible_cause": "در منابع ثانویه برای Perla Pro و Verona گزارش شده است.",
+      "safe_note": "این شرح، دستور تعمیر نیست. بازکردن محفظه، بررسی گاز، احتراق، دودکش، فن، قطعات برقی و برد فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "secondary_unverified",
+      "source_note": "منبع ثانویه: https://tbdtco.com/butane-package-error-codes/ ؛ برای استفاده قطعی باید با دفترچه رسمی همان مدل تطبیق شود."
+    },
+    {
+      "id": "butan_e03_e3",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E03/E3",
+      "description": "خطای مرتبط با سامانه تخلیه محصولات احتراق یا حفاظت دود در برخی مدل‌ها.",
+      "possible_cause": "معنی و اجزای مشمول با نوع محفظه احتراق و نسخه مدل تغییر می‌کند.",
+      "safe_note": "این شرح، دستور تعمیر نیست. بازکردن محفظه، بررسی گاز، احتراق، دودکش، فن، قطعات برقی و برد فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "secondary_unverified",
+      "source_note": "منبع ثانویه: https://tbdtco.com/butane-package-error-codes/ ؛ برای استفاده قطعی باید با دفترچه رسمی همان مدل تطبیق شود."
+    },
+    {
+      "id": "butan_e04_e4",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E04/E4",
+      "description": "خطای فشار آب مدار گرمایش در برخی مدل‌ها؛ جزئیات نمایش و محدوده مجاز باید از دفترچه همان مدل خوانده شود.",
+      "possible_cause": "در منابع ثانویه برای Perla Pro گزارش شده است.",
+      "safe_note": "این شرح، دستور تعمیر نیست. بازکردن محفظه، بررسی گاز، احتراق، دودکش، فن، قطعات برقی و برد فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "secondary_unverified",
+      "source_note": "منبع ثانویه: https://tbdtco.com/butane-package-error-codes/ ؛ برای استفاده قطعی باید با دفترچه رسمی همان مدل تطبیق شود."
+    },
+    {
+      "id": "butan_e06_e07",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E06/E07",
+      "description": "در خانواده‌ای از مدل‌های دیجیتال بوتان، E06 به حسگر دمای آب مصرفی و E07 به حسگر دمای مدار گرمایش نسبت داده شده است.",
+      "possible_cause": "کدها در این رکورد گروهی آمده‌اند؛ پیش از تفسیر، کد دقیق و مدل باید جداگانه ثبت شود.",
+      "safe_note": "این شرح، دستور تعمیر نیست. بازکردن محفظه، بررسی گاز، احتراق، دودکش، فن، قطعات برقی و برد فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "secondary_unverified",
+      "source_note": "منبع ثانویه: https://tbdtco.com/butane-package-error-codes/ ؛ برای استفاده قطعی باید با دفترچه رسمی همان مدل تطبیق شود."
+    },
+    {
+      "id": "butan_e09",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E09",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e11",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E11",
+      "description": "تشخیص سیگنال شعله پیش از فرمان عادی کنترل در برخی مدل‌ها.",
+      "possible_cause": "منابع ثانویه این معنا را برای Perla/Perla Pro گزارش می‌کنند؛ تأیید رسمی مدل‌محور لازم است.",
+      "safe_note": "این شرح، دستور تعمیر نیست. بازکردن محفظه، بررسی گاز، احتراق، دودکش، فن، قطعات برقی و برد فقط توسط تکنسین واجد صلاحیت انجام شود.",
+      "source_status": "secondary_unverified",
+      "source_note": "منبع ثانویه: https://tbdtco.com/butane-package-error-codes/ ؛ برای استفاده قطعی باید با دفترچه رسمی همان مدل تطبیق شود."
+    },
+    {
+      "id": "butan_e15",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E15",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e17",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E17",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e28",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E28",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e37_e40_e41_e42",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E37/E40/E41/E42",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e62",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E62",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e72",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E72",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e80",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E80",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e81",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E81",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e82_e83",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E82/E83",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e84",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E84",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e98",
+      "brand_id": "butan",
+      "model_ids": [],
+      "model_scope": "مدل/نسخه نامشخص",
+      "code": "E98",
+      "description": null,
+      "possible_cause": null,
+      "safe_note": "معنی و اقدام وابسته به مدل و نسخه برد است؛ بدون دفترچه همان مدل تفسیر قطعی نشود. بررسی داخلی دستگاه فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "code_list_only_unverified",
+      "source_note": "فقط کد توسط کاربر قبلاً فهرست شده؛ معنی و مدل‌های مشمول در داده موجود نیست."
+    },
+    {
+      "id": "butan_e011",
+      "brand_id": "butan",
+      "model_ids": [
+        "bu_perla",
+        "bu_verona"
+      ],
+      "model_scope": "گزارش ثانویه برای برخی نسخه‌های Perla/Perla Pro/Verona؛ تطبیق دقیق الزامی",
+      "code": "E011",
+      "description": "تشخیص وضعیت شعله پیش از فرمان کنترل؛ در برخی منابع برای Perla/Perla Pro ذکر شده است.",
+      "possible_cause": "منابع ثانویه متفاوت‌اند؛ از تعمیم به مدل دیگر خودداری شود.",
+      "safe_note": "شرح مرجع است و دستور تعمیر محسوب نمی‌شود. بررسی داخلی دستگاه، گاز، احتراق، دودکش و برق فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "secondary_unverified",
+      "source_note": "منابع ثانویه: https://tbdtco.com/butane-package-error-codes/ و https://www.xco.ir/ ؛ دفترچه رسمی مدل باید ملاک نهایی باشد."
+    },
+    {
+      "id": "butan_e08",
+      "brand_id": "butan",
+      "model_ids": [
+        "bu_perla",
+        "bu_verona"
+      ],
+      "model_scope": "گزارش ثانویه برای برخی نسخه‌های Perla/Perla Pro/Verona؛ تطبیق دقیق الزامی",
+      "code": "E08",
+      "description": "در برخی منابع ثانویه به مدار ترموستات اتاقی نسبت داده شده؛ پوشش مدل نامشخص است.",
+      "possible_cause": "منابع ثانویه متفاوت‌اند؛ از تعمیم به مدل دیگر خودداری شود.",
+      "safe_note": "شرح مرجع است و دستور تعمیر محسوب نمی‌شود. بررسی داخلی دستگاه، گاز، احتراق، دودکش و برق فقط توسط تکنسین واجد صلاحیت.",
+      "source_status": "secondary_unverified",
+      "source_note": "منابع ثانویه: https://tbdtco.com/butane-package-error-codes/ و https://www.xco.ir/ ؛ دفترچه رسمی مدل باید ملاک نهایی باشد."
+    }
+  ],
+  "counts": {
+    "brands": 2,
+    "models": 18,
+    "fault_codes": 41,
+    "iran_radiator_faults": 23,
+    "butan_code_placeholders": 18
+  },
+  "documents": [
+    {
+      "id": "doc_butan_secondary",
+      "title": "مقایسه ثانویه کدهای خطای بوتان (غیررسمی)",
+      "brand_id": "butan",
+      "source_url": "https://tbdtco.com/butane-package-error-codes/",
+      "verification_status": "secondary_unverified",
+      "note": "برای یافتن اختلاف کدها؛ جایگزین دفترچه رسمی نیست."
+    },
+    {
+      "id": "doc_ir_manual_index",
+      "title": "فهرست دسترسی به دفترچه‌های ایران رادیاتور (میزبان ثالث)",
+      "brand_id": "iran_radiator",
+      "source_url": "https://minagar.ir/product/manual-iran-radiator-boilers/",
+      "verification_status": "third_party_host_official_manuals",
+      "note": "صفحه میزبان ثالث است؛ فایل هر مدل باید جداگانه بررسی و منبع دقیق ثبت شود."
+    }
+  ],
+  "maintenance_guides": [
+    {
+      "id": "guide_safe_1",
+      "title": "ثبت مشخصات پلاک دستگاه",
+      "brand_id": null,
+      "model_id": null,
+      "content": "پیش از جستجوی خطا، برند، نام کامل مدل، نوع محفظه احتراق، شماره نسخه کنترل و تصویر پلاک را در پرونده فنی ثبت کنید. کد یک مدل را به مدل مشابه تعمیم ندهید.",
+      "safety_note": "فقط مشاهده اطلاعات بیرونی دستگاه؛ برای بازکردن قاب یا دسترسی به قطعات اقدام نکنید.",
+      "source_note": "راهنمای عمومی ثبت اطلاعات؛ بدون ادعای دستورالعمل سازنده.",
+      "source_status": "general_safety_reference"
+    },
+    {
+      "id": "guide_safe_2",
+      "title": "ثبت دقیق کد خطا",
+      "brand_id": null,
+      "model_id": null,
+      "content": "کد را دقیقاً با حروف، اعداد و ترتیب چراغ‌ها ثبت کنید. زمان بروز، حالت کار دستگاه و اینکه خطا پیوسته یا متناوب است را یادداشت کنید.",
+      "safety_note": "برای ثبت خطا قاب دستگاه را باز نکنید و هیچ قطعه‌ای را جدا نکنید.",
+      "source_note": "راهنمای عمومی مستندسازی عیب.",
+      "source_status": "general_safety_reference"
+    },
+    {
+      "id": "guide_safe_3",
+      "title": "تفکیک کدهای دیجیتال و چراغی",
+      "brand_id": null,
+      "model_id": null,
+      "content": "کدهای نمایشگر دیجیتال و الگوی چشمک‌زدن چراغ‌ها دو روش کدگذاری متفاوت‌اند. جدول هر خانواده و مدل باید جدا نگهداری شود.",
+      "safety_note": "از تبدیل الگوی چراغ یک مدل به کد دیجیتال مدل دیگر خودداری کنید.",
+      "source_note": "راهنمای عمومی؛ نیازمند دفترچه مدل.",
+      "source_status": "general_safety_reference"
+    },
+    {
+      "id": "guide_safe_4",
+      "title": "حدود ایمنی در خطاهای احتراق و دود",
+      "brand_id": null,
+      "model_id": null,
+      "content": "هر خطایی که به شعله، گاز، فن، پرشر دود، ترموستات دود یا مسیر تخلیه مربوط است باید به‌عنوان موضوع ایمنی تلقی شود.",
+      "safety_note": "از راه‌اندازی مکرر، بازکردن محفظه، دستکاری شیر گاز یا دودکش خودداری کنید؛ دستگاه باید توسط تکنسین مجاز بررسی شود.",
+      "source_note": "راهنمای ایمنی عمومی.",
+      "source_status": "general_safety_reference"
+    },
+    {
+      "id": "guide_safe_5",
+      "title": "حدود ایمنی در خطاهای برق و برد",
+      "brand_id": null,
+      "model_id": null,
+      "content": "خطاهای مرتبط با برد، سیم‌کشی، حسگرها و تغذیه برق نیازمند ارزیابی تخصصی هستند.",
+      "safety_note": "بدنه را باز نکنید و به سیم‌ها، برد یا اتصالات داخلی دست نزنید.",
+      "source_note": "راهنمای ایمنی عمومی.",
+      "source_status": "general_safety_reference"
+    },
+    {
+      "id": "guide_safe_6",
+      "title": "ثبت سابقه تعمیر و قطعه",
+      "brand_id": null,
+      "model_id": null,
+      "content": "پس از انجام سرویس توسط تکنسین، تاریخ، مدل دقیق، کد اولیه، قطعه تعویض‌شده، شماره قطعه و نتیجه نهایی را ثبت کنید.",
+      "safety_note": "اطلاعات ثبت‌شده باید گزارش تکنسین باشد؛ این بخش جایگزین دستور کار ایمن یا صلاحیت فنی نیست.",
+      "source_note": "الگوی مستندسازی داخلی.",
+      "source_status": "general_safety_reference"
+    },
+    {
+      "id": "guide_safe_7",
+      "title": "کنترل‌های بیرونی و قابل مشاهده",
+      "brand_id": null,
+      "model_id": null,
+      "content": "اطلاعات قابل مشاهده روی نمایشگر و فشارسنج بیرونی را بدون بازکردن دستگاه ثبت کنید و آن را با دفترچه همان مدل مقایسه کنید.",
+      "safety_note": "تنظیمات یا تغییرات را فقط در محدوده‌ای انجام دهید که دفترچه کاربر صراحتاً مجاز دانسته؛ هر وضعیت غیرعادی را به تکنسین بسپارید.",
+      "source_note": "راهنمای عمومی؛ حدود مجاز وابسته به مدل.",
+      "source_status": "general_safety_reference"
+    }
+  ],
+  "symptoms": [],
+  "components": [],
+  "bookmarks": [],
+  "technician_notes": [],
+  "parts": []
+}

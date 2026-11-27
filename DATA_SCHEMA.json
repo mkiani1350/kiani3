@@ -1,0 +1,84 @@
+{
+  "version": "0.11",
+  "storage": "SQLite on Android; localStorage only for direct browser preview",
+  "collections": {
+    "brands": [
+      {
+        "id": "string|number?",
+        "name": "string",
+        "models": [
+          "string"
+        ]
+      }
+    ],
+    "customers": [
+      {
+        "id": "string|number",
+        "name": "string",
+        "phone": "string?",
+        "phone2": "string?",
+        "address": "string?",
+        "note": "string?"
+      }
+    ],
+    "appliances": [
+      {
+        "id": "string|number",
+        "customerId": "string|number?",
+        "brand": "string?",
+        "model": "string?",
+        "serialNumber": "string?"
+      }
+    ],
+    "jobs": [
+      {
+        "id": "string|number",
+        "customerId": "string|number?",
+        "applianceId": "string|number?",
+        "model": "string?",
+        "issue": "string?",
+        "result": "string?",
+        "status": "string?",
+        "labor": "number?",
+        "cost": "number?",
+        "date": "ISO-8601 string?"
+      }
+    ],
+    "parts": [
+      {
+        "id": "string|number",
+        "name": "string",
+        "qty": "number?",
+        "price": "number?",
+        "note": "string?"
+      }
+    ],
+    "faults": [
+      {
+        "id": "string|number",
+        "brand": "string?",
+        "model": "string?",
+        "kind": "string?",
+        "code": "string?",
+        "description": "string?",
+        "source": "string?",
+        "status": "string?"
+      }
+    ]
+  },
+  "verification_policy": "Fault records must cite the exact model/manual and remain unverified until checked.",
+  "notes": [
+    "Service edit does not alter consumed inventory quantities.",
+    "Deleting a service restores its recorded consumed quantity to the matching part if that part still exists.",
+    "Customer, appliance, and part deletion is blocked while dependent records exist.",
+    "Finance report totals recorded labor and recorded costs only; it is not net profit or collected revenue.",
+    "Canceling a delete operation must not mutate inventory.",
+    "Backup restore validates collection shapes and customer/appliance/part references.",
+    "Service entry rejects negative or non-finite labor, costs, and consumed quantities.",
+    "Service entry validates customer and appliance ownership before changing inventory.",
+    "New record identifiers are generated monotonically within the current app session to avoid same-millisecond collisions.",
+    "Failed service persistence rolls back the in-memory service record and consumed inventory quantity.",
+    "SQLite foreign-key enforcement is enabled in the database connection configuration.",
+    "A service cannot be saved with an appliance assigned to a different customer."
+  ]
+}
